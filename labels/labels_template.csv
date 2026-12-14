@@ -1,0 +1,5 @@
+video,fencer,person,start_s,end_s,label,labeller,notes
+example_drill01,0,Alex,0.00,1.20,en_garde,GT,
+example_drill01,0,Alex,1.20,1.85,advance,GT,
+example_drill01,0,Alex,1.85,2.40,lunge,GT,
+example_drill01,0,Alex,2.40,3.10,recovery,GT,

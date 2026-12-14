@@ -1,0 +1,197 @@
+video,fencer,person,start_s,end_s,label,labeller,notes
+PXL_20261202_003518543,0,fencer_A,0.0,2.14,en_garde,,en garde
+PXL_20261202_003518543,0,fencer_A,2.14,2.71,lunge,,lunge
+PXL_20261202_003518543,0,fencer_A,2.71,3.61,recovery,,recovery
+PXL_20261202_003518543,0,fencer_A,3.61,4.39,en_garde,,en garde
+PXL_20261202_003543031,0,fencer_A,0.0,4.66,en_garde,,still - probably en_garde
+PXL_20261202_003543031,0,fencer_A,4.66,5.9,lunge,,moving
+PXL_20261202_003543031,0,fencer_A,5.9,6.7,recovery,,still - probably en_garde
+PXL_20261202_003543031,0,fencer_A,6.7,7.49,en_garde,,moving
+PXL_20261202_003629426,0,fencer_A,0.0,1.634,en_garde,gab,still - probably en_garde
+PXL_20261202_003629426,0,fencer_A,1.634,2.551,lunge,gab,moving
+PXL_20261202_003629426,0,fencer_A,2.551,3.0,recovery,gab,moving
+PXL_20261202_003629426,0,fencer_A,3.0,3.67,en_garde,gab,still - probably en_garde
+PXL_20261202_003638345,0,fencer_A,0.0,3.5,en_garde,gab,still - probably en_garde
+PXL_20261202_003638345,0,fencer_A,3.5,4.5,lunge,gab,moving
+PXL_20261202_003638345,0,fencer_A,4.5,5.0,recovery,gab,moving
+PXL_20261202_003638345,0,fencer_A,5.0,5.27,en_garde,gab,
+PXL_20261202_003649088,0,fencer_A,0.0,2.674,en_garde,gab,still - probably en_garde
+PXL_20261202_003649088,0,fencer_A,2.674,3.86,lunge,gab,moving
+PXL_20261202_003649088,0,fencer_A,3.86,4.28,recovery,gab,still - probably en_garde
+PXL_20261202_003649088,0,fencer_A,4.28,4.4,en_garde,gab,moving
+PXL_20261202_003911458,0,fencer_A,0.0,5.0,en_garde,gab,still - probably en_garde
+PXL_20261202_003911458,0,fencer_A,5.0,6.2,lunge,gab,moving
+PXL_20261202_003911458,0,fencer_A,6.2,6.755,recovery,gab,still - probably en_garde
+PXL_20261202_003943418,0,fencer_A,0.0,3.66,en_garde,gab,still - probably en_garde
+PXL_20261202_003943418,0,fencer_A,3.66,5.27,lunge,gab,moving
+PXL_20261202_003943418,0,fencer_A,5.27,5.7,recovery,gab,still - probably en_garde
+PXL_20261202_003943418,0,fencer_A,5.7,5.918,en_garde,gab,moving
+PXL_20261202_004027070,0,fencer_A,0.0,4.36,en_garde,gab,still - probably en_garde
+PXL_20261202_004027070,0,fencer_A,4.36,5.19,lunge,gab,moving
+PXL_20261202_004027070,0,fencer_A,5.7,5.9,unsure,gab,moving
+PXL_20261202_004044231,0,fencer_A,0.0,4.57,en_garde,gab,still - probably en_garde
+PXL_20261202_004044231,0,fencer_A,4.57,5.53,lunge,gab,moving
+PXL_20261202_004044231,0,fencer_A,5.53,5.97,recovery,gab,moving
+PXL_20261202_004044231,0,fencer_A,5.97,6.5,en_garde,gab,still - probably en_garde
+PXL_20261202_004103130,0,fencer_A,0.0,6.53,en_garde,gab,still - probably en_garde
+PXL_20261202_004103130,0,fencer_A,6.53,7.88,lunge,gab,moving
+PXL_20261202_004103130,0,fencer_A,7.88,8.67,recovery,gab,still - probably en_garde
+PXL_20261202_004103130,0,fencer_A,8.67,10.0,en_garde,gab,moving
+PXL_20261202_004216722,0,fencer_A,0.0,5.31,en_garde,gab,still - probably en_garde
+PXL_20261202_004216722,0,fencer_A,5.31,9.61,advance,gab,moving
+PXL_20261202_004240237,0,fencer_A,0.0,3.79,en_garde,gab,still - probably en_garde
+PXL_20261202_004240237,0,fencer_A,3.79,4.56,advance,gab,moving
+PXL_20261202_004240237,0,fencer_A,4.64,4.739,en_garde,gab,moving
+PXL_20261202_004240237,0,fencer_A,4.739,5.61,advance,gab,moving
+PXL_20261202_004240237,0,fencer_A,5.61,5.81,en_garde,gab,moving
+PXL_20261202_004240237,0,fencer_A,5.81,6.54,advance,gab,
+PXL_20261202_004240237,0,fencer_A,6.54,6.98,en_garde,gab,
+PXL_20261202_004240237,0,fencer_A,6.98,7.68,advance,gab,
+PXL_20261202_004240237,0,fencer_A,7.68,8.11,en_garde,gab,
+PXL_20261202_004240237,0,fencer_A,8.11,8.5,advance,gab,
+PXL_20261202_004240237,0,fencer_A,8.5,8.6,en_garde,gab,
+PXL_20261202_004303738,0,fencer_A,0.0,5.98,en_garde,gab,still - probably en_garde
+PXL_20261202_004303738,0,fencer_A,5.98,6.62,advance,gab,moving
+PXL_20261202_004303738,0,fencer_A,6.62,6.95,en_garde,gab,moving
+PXL_20261202_004303738,0,fencer_A,6.95,7.52,advance,gab,moving
+PXL_20261202_004303738,0,fencer_A,7.52,7.88,en_garde,gab,moving
+PXL_20261202_004303738,0,fencer_A,7.88,8.49,advance,gab,moving
+PXL_20261202_004303738,0,fencer_A,8.49,8.93,en_garde,gab,
+PXL_20261202_004303738,0,fencer_A,8.93,9.53,advance,gab,
+PXL_20261202_004303738,0,fencer_A,9.53,9.78,en_garde,gab,
+PXL_20261202_004303738,0,fencer_A,9.78,10.05,advance,gab,
+PXL_20261202_005745085,0,fencer_A,0.0,3.64,en_garde,gab,still - probably en_garde
+PXL_20261202_005745085,0,fencer_A,3.64,4.31,advance,gab,moving
+PXL_20261202_005745085,0,fencer_A,4.31,4.86,en_garde,gab,moving
+PXL_20261202_005745085,0,fencer_A,4.86,5.43,advance,gab,moving
+PXL_20261202_005745085,0,fencer_A,5.43,5.6,en_garde,gab,
+PXL_20261202_005745085,0,fencer_A,5.6,6.0,advance,gab,
+PXL_20261202_005745085,0,fencer_A,6.0,6.031,en_garde,gab,
+PXL_20261202_005745085,0,fencer_A,6.031,6.23,advance,gab,
+PXL_20261202_005847869,0,fencer_A,0.0,2.57,en_garde,,still - probably en_garde
+PXL_20261202_005847869,0,fencer_A,2.57,5.93,advance,,moving
+PXL_20261202_005904383,0,fencer_A,0.0,3.0,en_garde,,still - probably en_garde
+PXL_20261202_005904383,0,fencer_A,3.0,3.47,advance,,moving
+PXL_20261202_005904383,0,fencer_A,3.47,4.14,en_garde,,moving
+PXL_20261202_005904383,0,fencer_A,4.14,4.8,advance,,
+PXL_20261202_005904383,0,fencer_A,4.8,4.9,en_garde,,
+PXL_20261202_005904383,0,fencer_A,4.9,7.64,advance,,
+PXL_20261202_005923633,0,fencer_A,0.0,3.21,en_garde,,still - probably en_garde
+PXL_20261202_005923633,0,fencer_A,3.21,3.54,advance,,moving
+PXL_20261202_005923633,0,fencer_A,3.54,4.04,en_garde,,moving
+PXL_20261202_005923633,0,fencer_A,4.04,4.34,advance,,
+PXL_20261202_005923633,0,fencer_A,4.34,4.67,en_garde,,
+PXL_20261202_005923633,0,fencer_A,4.67,5.07,advance,,
+PXL_20261202_005923633,0,fencer_A,5.07,5.28,en_garde,,
+PXL_20261202_005923633,0,fencer_A,5.28,5.88,advance,,
+PXL_20261202_005923633,0,fencer_A,5.88,6.28,en_garde,,
+PXL_20261202_005923633,0,fencer_A,6.28,6.64,advance,,
+PXL_20261202_005923633,0,fencer_A,6.64,6.81,en_garde,,
+PXL_20261202_005923633,0,fencer_A,6.81,7.49,advance,,
+PXL_20261202_005946886,0,fencer_A,0.0,3.9,en_garde,,still - probably en_garde
+PXL_20261202_005946886,0,fencer_A,3.9,4.7,advance,,moving
+PXL_20261202_005946886,0,fencer_A,4.7,4.97,en_garde,,
+PXL_20261202_005946886,0,fencer_A,4.97,5.402,advance,,
+PXL_20261202_005946886,0,fencer_A,5.402,5.702,en_garde,,
+PXL_20261202_005946886,0,fencer_A,5.702,8.5,advance,,
+PXL_20261202_010008850,0,fencer_A,0.0,4.94,en_garde,,still - probably en_garde
+PXL_20261202_010008850,0,fencer_A,4.94,5.44,advance,,moving
+PXL_20261202_010008850,0,fencer_A,5.44,5.57,en_garde,,
+PXL_20261202_010008850,0,fencer_A,5.57,6.14,advance,,
+PXL_20261202_010008850,0,fencer_A,6.14,6.47,en_garde,,
+PXL_20261202_010008850,0,fencer_A,6.47,7.04,advance,,
+PXL_20261202_010008850,0,fencer_A,7.04,7.34,en_garde,,
+PXL_20261202_010008850,0,fencer_A,7.34,8.903,advance,,
+PXL_20261202_010107326,0,fencer_A,0.0,4.73,en_garde,,still - probably en_garde
+PXL_20261202_010107326,0,fencer_A,4.73,8.92,advance,,moving
+PXL_20261202_010126217,0,fencer_A,0.0,5.04,en_garde,,still - probably en_garde
+PXL_20261202_010126217,0,fencer_A,5.04,6.01,advance,,moving
+PXL_20261202_010126217,0,fencer_A,6.04,6.94,advance,,moving
+PXL_20261202_010126217,0,fencer_A,6.95,7.98,advance,,moving
+PXL_20261202_010126217,0,fencer_A,7.98,9.05,advance,,moving
+PXL_20261202_010126217,0,fencer_A,9.06,10.05,advance,,moving
+PXL_20261202_010244714,0,fencer_A,0.0,3.76,en_garde,,still - probably en_garde
+PXL_20261202_010244714,0,fencer_A,3.76,7.52,advance,,moving
+PXL_20261202_010302744,0,fencer_A,0.0,3.458,en_garde,,still - probably en_garde
+PXL_20261202_010302744,0,fencer_A,3.458,4.45,advance,,moving
+PXL_20261202_010302744,0,fencer_A,4.45,4.49,en_garde,,
+PXL_20261202_010302744,0,fencer_A,4.49,5.8,advance,,moving
+PXL_20261202_010302744,0,fencer_A,5.8,7.06,advance,,moving
+PXL_20261202_010302744,0,fencer_A,7.06,8.0,advance,,moving
+PXL_20261202_010302744,0,fencer_A,8.0,9.13,advance,,moving
+PXL_20261202_010302744,0,fencer_A,9.13,10.16,advance,,moving
+PXL_20261202_010400921,0,fencer_A,0.0,4.47,en_garde,,still - probably en_garde
+PXL_20261202_010400921,0,fencer_A,4.47,5.24,advance,,moving
+PXL_20261202_010400921,0,fencer_A,5.24,5.4,en_garde,,moving
+PXL_20261202_010400921,0,fencer_A,5.4,6.14,advance,,
+PXL_20261202_010400921,0,fencer_A,6.14,6.27,en_garde,,
+PXL_20261202_010400921,0,fencer_A,6.27,8.67,advance,,
+PXL_20261202_010425699,0,fencer_A,0.0,2.09,en_garde,,still - probably en_garde
+PXL_20261202_010425699,0,fencer_A,2.09,2.9,advance,,moving
+PXL_20261202_010425699,0,fencer_A,2.9,3.0,en_garde,,
+PXL_20261202_010425699,0,fencer_A,3.0,3.67,advance,,
+PXL_20261202_010425699,0,fencer_A,3.67,3.77,en_garde,,
+PXL_20261202_010425699,0,fencer_A,3.77,4.44,advance,,
+PXL_20261202_010425699,0,fencer_A,4.44,4.58,en_garde,,
+PXL_20261202_010425699,0,fencer_A,4.58,6.3,advance,,
+PXL_20261202_010924651,0,fencer_A,0.0,3.32,en_garde,,still - probably en_garde
+PXL_20261202_010924651,0,fencer_A,3.32,6.01,retreat,,moving
+PXL_20261202_010944272,0,fencer_A,0.0,3.82,en_garde,,still - probably en_garde
+PXL_20261202_010944272,0,fencer_A,3.83,4.61,retreat,,moving
+PXL_20261202_010944272,0,fencer_A,4.61,5.45,retreat,,moving
+PXL_20261202_010944272,0,fencer_A,5.45,6.21,retreat,,moving
+PXL_20261202_010944272,0,fencer_A,6.21,7.12,retreat,,moving
+PXL_20261202_010944272,0,fencer_A,7.12,7.99,retreat,,moving
+PXL_20261202_011004917,0,fencer_A,0.0,3.05,en_garde,,still - probably en_garde
+PXL_20261202_011004917,0,fencer_A,3.05,7.0,retreat,,moving
+PXL_20261202_011033271,0,fencer_A,0.0,5.04,en_garde,,still - probably en_garde
+PXL_20261202_011033271,0,fencer_A,5.04,5.7,retreat,,moving
+PXL_20261202_011033271,0,fencer_A,5.7,5.74,en_garde,,
+PXL_20261202_011033271,0,fencer_A,5.74,7.04,retreat,,
+PXL_20261202_011033271,0,fencer_A,7.04,7.17,en_garde,,
+PXL_20261202_011033271,0,fencer_A,7.17,7.91,retreat,,
+PXL_20261202_011033271,0,fencer_A,7.91,8.04,en_garde,,
+PXL_20261202_011033271,0,fencer_A,8.04,8.67,retreat,,
+PXL_20261202_011033271,0,fencer_A,8.67,8.77,en_garde,,
+PXL_20261202_011033271,0,fencer_A,8.77,10.37,retreat,,
+PXL_20261202_011050364,0,fencer_A,0.0,4.83,en_garde,,still - probably en_garde
+PXL_20261202_011050364,0,fencer_A,4.83,7.82,retreat,,moving
+PXL_20261202_011108457,0,fencer_A,0.0,4.72,en_garde,,still - probably en_garde
+PXL_20261202_011108457,0,fencer_A,4.72,5.58,retreat,,moving
+PXL_20261202_011108457,0,fencer_A,5.58,6.26,retreat,,moving
+PXL_20261202_011108457,0,fencer_A,6.26,7.13,retreat,,moving
+PXL_20261202_011108457,0,fencer_A,7.13,7.82,retreat,,moving
+PXL_20261202_011126252,0,fencer_A,0.0,3.73,en_garde,,still - probably en_garde
+PXL_20261202_011126252,0,fencer_A,3.73,8.0,retreat,,moving
+PXL_20261202_011156755,0,fencer_A,0.0,3.7,en_garde,,still - probably en_garde
+PXL_20261202_011156755,0,fencer_A,3.7,6.52,retreat,,moving
+PXL_20261202_011212203,0,fencer_A,0.0,1.6,en_garde,,still - probably en_garde
+PXL_20261202_011212203,0,fencer_A,1.6,2.43,retreat,,moving
+PXL_20261202_011212203,0,fencer_A,2.43,3.3,retreat,,moving
+PXL_20261202_011212203,0,fencer_A,4.07,4.77,retreat,,moving
+PXL_20261202_011212203,0,fencer_A,4.77,5.47,retreat,,moving
+PXL_20261202_011242054,0,fencer_A,0.0,4.07,en_garde,,still - probably en_garde
+PXL_20261202_011242054,0,fencer_A,4.07,7.05,retreat,,moving
+PXL_20261202_011256366,0,fencer_A,0.0,2.81,en_garde,,still - probably en_garde
+PXL_20261202_011256366,0,fencer_A,2.81,3.61,retreat,,moving
+PXL_20261202_011256366,0,fencer_A,3.61,3.78,en_garde,,
+PXL_20261202_011256366,0,fencer_A,3.78,4.75,retreat,,
+PXL_20261202_011256366,0,fencer_A,4.75,4.78,en_garde,,
+PXL_20261202_011256366,0,fencer_A,4.78,5.72,retreat,,
+PXL_20261202_011256366,0,fencer_A,5.72,5.85,en_garde,,
+PXL_20261202_011256366,0,fencer_A,5.85,6.6,retreat,,
+PXL_20261202_011256366,0,fencer_A,6.6,6.72,en_garde,,
+PXL_20261202_011256366,0,fencer_A,6.72,7.63,retreat,,
+PXL_20261202_011256366,0,fencer_A,7.63,7.7,en_garde,,
+PXL_20261202_011256366,0,fencer_A,7.7,7.861,en_garde,,
+PXL_20261202_011354066,0,fencer_A,0.0,2.63,en_garde,,still - probably en_garde
+PXL_20261202_011354066,0,fencer_A,2.63,3.77,advance,,moving
+PXL_20261202_011354066,0,fencer_A,3.8,4.73,retreat,,moving
+PXL_20261202_011354066,0,fencer_A,4.73,4.96,en_garde,,moving
+PXL_20261202_011354066,0,fencer_A,4.96,7.03,retreat,,moving
+PXL_20261202_011354066,0,fencer_A,7.03,7.73,lunge,,moving
+PXL_20261202_011354066,0,fencer_A,7.73,8.37,recovery,,moving
+PXL_20261202_011354066,0,fencer_A,8.37,9.5,lunge,,moving
+PXL_20261202_011354066,0,fencer_A,9.5,10.15,recovery,,moving
+PXL_20261202_011354066,0,fencer_A,10.15,10.46,en_garde,,moving
+PXL_20261202_011354066,0,fencer_A,10.46,11.72,retreat,,moving
